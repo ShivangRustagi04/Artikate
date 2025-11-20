@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+sentence-transformers
+faiss-cpu
+openai == 0.28
+Spacy
+python-dotenv
+tqdm
